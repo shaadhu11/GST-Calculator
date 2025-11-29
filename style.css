@@ -1,0 +1,90 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.result-box {
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#gstRateDisplay {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+ .nav-tabs .nav-link {
+    border: none;
+    color: #333;
+    position: relative;
+    padding-bottom: 8px;
+  }
+
+  .nav-tabs .nav-link.active { 
+    font-weight: bold;
+  }
+
+  .nav-tabs .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: orange;
+    border-radius: 2px;
+  }
+
+input[type=range] {
+    
+    width: 100%;
+    height: 6px;
+    border-radius: 5px;
+    
+  }
+  
+  input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(to right, orange 0%, orange 10%, #ddd 10%, #ddd 100%);
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Thumb styling */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: orange;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  margin-top: -6px; /* Align thumb vertically */
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: orange;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+/* Firefox fill */
+input[type="range"]::-moz-range-progress {
+  background-color: orange;
+  height: 8px;
+}
+
+/* Firefox track */
+input[type="range"]::-moz-range-track {
+  background-color: #ddd;
+  height: 8px;
+}
+
+.symbol{
+  color: orange;
+}
